@@ -1,0 +1,49 @@
+.preloader-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 8, 18, 0.88);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.preloader-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem 2.5rem;
+    border-radius: 1.5rem;
+    background: linear-gradient(160deg, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.7));
+    border: 1px solid rgba(34, 211, 238, 0.2);
+    box-shadow: 0 24px 60px rgba(2, 6, 23, 0.75);
+}
+
+.preloader-video {
+    width: 180px;
+    height: 180px;
+    border-radius: 1rem;
+    object-fit: cover;
+    box-shadow: 0 16px 40px rgba(59, 130, 246, 0.35);
+}
+
+.preloader-text {
+    font-size: 1rem;
+    color: #e2e8f0;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+@media (max-width: 640px) {
+    .preloader-card {
+        padding: 1.5rem 1.75rem;
+    }
+
+    .preloader-video {
+        width: 140px;
+        height: 140px;
+    }
+}
